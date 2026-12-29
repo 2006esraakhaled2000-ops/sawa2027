@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Merry Christmas My Love 🎄</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="snow" id="snow"></div>
+<div class="decor" id="decor"></div>
+
+<!-- مكان الأغنية -->
+<audio id="song" loop>
+  <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<div class="wrap">
+
+  <div class="tree">🎄</div>
+  <h1>Merry Christmas<br>يا حبيبي 🤍</h1>
+  <p class="sub">دي مفاجأة صغيرة مني ليك، عشان تعرف انت غالي عندي قد ايه 🎁✨</p>
+
+  <button class="btn" onclick="playSong()">🎵 شغّل الأغنية ودوس هنا</button>
+
+  <!-- الكلام اللي بيتكتب قدام عينه تحت الشجرة -->
+  <div class="typed-card">
+    <span id="typed"></span><span class="cursor">|</span>
+  </div>
+
+  <!-- العداد -->
+  <div class="card">
+    <h2>إحنا سوا من 7/4/2024 💞</h2>
+    <div class="counter">
+      <div class="box"><b id="d">0</b><span>يوم</span></div>
+      <div class="box"><b id="h">0</b><span>ساعة</span></div>
+      <div class="box"><b id="m">0</b><span>دقيقة</span></div>
+      <div class="box"><b id="s">0</b><span>ثانية</span></div>
+    </div>
+    <p>كل ثانية من دول وانت في قلبي، من 2024 وإحنا سوا، وداخلين 2027 سوا بردو 🥹🤍</p>
+  </div>
+
+  <!-- صورتكم -->
+  <div class="photo">
+    <img src="6c429536-c78b-4dd8-b841-f745e5824b94.jpg" alt="صورتنا">
+    <p>دي مش مجرد صورة، دي أحلى ذكرى ليا معاك 🤍<br>
+    بحبك، وبحب ضحكتك، وبحب وجودك جنبي في كل وقت</p>
+  </div>
+
+  <div class="card">
+    أنا داخلة سنة جديدة 2027 وانت معايا، ودي لوحدها مخلياني مبسوطة أوي أوي 🥹🎄<br><br>
+    مبسوطة إنك لسه هنا، لسه حبيبي وسندي وأقرب حد لقلبي. السنة اللي فاتت عدت بحلوها وتعبها، بس أحلى ما فيها إنك كنت معايا فيها.<br><br>
+    عايزة 2027 تبقى أهدى علينا وأحلى لينا، ونفضل سوا ونضحك سوا ونحقق كل اللي بنحلم بيه سوا.<br><br>
+    كل سنة وانت طيب يا حبيبي، كل سنة وانت معايا، وكل سنة وأنا بحبك أكتر وأكتر وأكتر 🤍🎁✨
+  </div>
+
+  <button class="btn" onclick="boom()">دوس هنا يا حبيبي 🎆</button>
+  <div class="card" id="msg">بحبك أوي أوي أوي، ومبسوطة إنك معايا في 2027، وعايزاك معايا في كل السنين اللي جاية 🥹🤍🎄</div>
+
+    <!-- هدايا صغيرة -->
+  <div class="card">
+    <h2>افتح هداياك 🎁</h2>
+    <p>دوس على كل هدية</p>
+    <div class="gifts">
+      <button onclick="openGift(this,'بحب ضحكتك أوي 🤍')">🎁</button>
+      <button onclick="openGift(this,'انت سندي وأماني 🥹')">🎁</button>
+      <button onclick="openGift(this,'مبسوطة إنك معايا في 2027 🎄')">🎁</button>
+      <button onclick="openGift(this,'بحبك أكتر كل يوم ✨')">🎁</button>
+    </div>
+    <p id="giftMsg"></p>
+  </div>
+
+  <!-- أمنية 2027 -->
+  <div class="card">
+    <h2>اكتب أمنيتك ل 2027 ⭐</h2>
+    <input id="wish" placeholder="اكتب أمنيتك هنا...">
+    <br>
+    <button class="btn" onclick="makeWish()">   ⭐</button>
+    <div id="wishStar"></div>
+
+      <!-- الجملة اللي بتنور -->
+  <div class="gift-end">
+    <div class="gift-icon" onclick="explodeGift()">🎁</div>
+<p style="color:#ffd98a;font-size:13px">دوس على الهدية 🎁</p>
+    <h2 class="glow-text">You're my favorite gift</h2>
+    <p>انت هديتي المفضلة، في الكريسماس وفي كل يوم 🤍🎄</p>
+  
+  </div>
+
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
